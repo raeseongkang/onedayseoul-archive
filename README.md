@@ -10,7 +10,7 @@
 - **제외 항목 (보안·개인정보 보호)**: 회원(`users`), 주문(`orders`), 결제(`payments`), 문의(`customizes`), 세션(`sessions`) 등 개인정보 테이블은 일절 포함하지 않았습니다.
 
 ## 미복구 항목 & 추후 사진 복원 방법
-- 프로그램/본문에 연결된 외부 스토리지 사진 **281건**(`storage.onedayseoul.com` / `storage.ba-ton.kr`)은 백업 파일에 포함되지 않아 대체 카드로 표시됩니다.
+- 프로그램/본문에 연결된 외부 스토리지 사진 **249건**(`storage.onedayseoul.com` / `storage.ba-ton.kr`)은 백업 파일에 포함되지 않아 대체 카드로 표시됩니다.
 - 추후 외장하드 등에서 `/app/storage/onedayseoul/` 이미지 원본을 찾으면 파일명을 그대로 **`assets/storage/`** 폴더에 복사해 넣기만 하면 HTML 수정 없이 모든 사진이 자동 복원됩니다. (필요한 파일 목록: `missing-images.txt`)
 
 ## 실행 / 배포

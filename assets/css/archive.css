@@ -414,16 +414,32 @@ body {
 }
 
 .program-hero-poster {
-  margin-bottom: 28px;
+  margin-bottom: 24px;
+  max-width: 340px;
   background: #2f2a25;
   overflow: hidden;
+  border: 1px solid #e8e2da;
 }
 
 .program-hero-poster img {
   width: 100%;
-  max-height: 480px;
-  object-fit: cover;
+  height: auto;
   display: block;
+}
+
+.wechat-recovered-block {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #ece7e0;
+}
+
+.wechat-recovered-block img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 16px;
+  border: 1px solid #ebe5dd;
 }
 
 .program-hero-poster.img-missing {
